@@ -1,1 +1,4 @@
-Nothing to output - the added file 'hello_nim_12345.nim' is a source code file and should not be ignored.
+```
+# Generated from file changes
+# Protobuf files don't need special ignores as they're source files
+```
