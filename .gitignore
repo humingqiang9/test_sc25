@@ -1,3 +1,4 @@
-(button-shadow-style.css is a source file, so no ignores needed)
-
-(empty — output nothing)
+```
+# SQL query files - no build artifacts or dependencies detected
+# Current changes are only source/config files: query_users_over_18.sql
+```
