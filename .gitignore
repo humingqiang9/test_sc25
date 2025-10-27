@@ -1,17 +1,15 @@
 ```
-# Compiled and build artifacts
-*.fsxproj
-*.fsi
-*.fsx~
-*.fs~
-# Dependencies
-.paket/
-packages/
-# Logs and temp files
-*.log
+# Zig build artifacts
+zig-cache/
+*.zig-cache
+*.o
+*.obj
+*.out
+
+# Temporary files
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+*.temp
+
+# Logs
+*.log
 ```
