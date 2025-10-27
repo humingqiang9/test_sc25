@@ -1,15 +1,1 @@
-```
-# VBA files
-*.vba
-
-# Backup and temporary VBA files
-*.bak
-*.tmp
-*~$*.vba
-```
-
-Wait, I need to reconsider. VBA files (.vba) are source code files, not build artifacts or temporary files. They should not be ignored unless they are generated. Since these appear to be legitimate VBA source files being added to the repository, they should be tracked.
-
-```
-
-```
+Nothing should be ignored based on the provided file changes. The added file `mergeLists.hs` is a source code file that should be tracked in version control.
