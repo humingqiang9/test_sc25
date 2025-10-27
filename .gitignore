@@ -1,74 +1,38 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.serverless-*.yml
-
-# Environment
-.env
-.env.local
-.env.*
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+*.[Rr]out
+*.pdf
+*.svg
+*.png
+*.jpeg
+*.jpg
+*.gif
+*.tiff
+*.bmp
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
+renv/
+packrat/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
+# Environment
+.Rprofile
+.Renviron
 
-# System files
+# Editors
+.Rproj.user/
+.Rhistory
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
