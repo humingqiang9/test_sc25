@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.class
-```
+Nothing should be ignored based on the provided file changes. The added file 'Welcome0393596864.jsx' is a source code file and should not be added to .gitignore.
