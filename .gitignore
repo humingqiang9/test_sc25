@@ -1,1 +1,32 @@
-Nothing should be ignored since only a source code file (.cs) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.vcd
+*.log
+*.tmp
+*.out
+*.o
+*.obj
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build directories
+build/
+dist/
+target/
+```
