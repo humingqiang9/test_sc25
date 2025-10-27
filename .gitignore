@@ -1,20 +1,25 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdo
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-Pods/
-Carthage/
-build/
-DerivedData/
+octave-workspace/
+__pycache__/
+*.pyc
+*.pyo
 
-# Environment
-.env
-.env.local
-.env.*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
@@ -25,16 +30,4 @@ DerivedData/
 # System files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp files
-*.tmp
-*.temp
 ```
