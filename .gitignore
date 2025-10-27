@@ -1,3 +1,39 @@
-(network_puppet_class_e219b699b10b7d7c.pp is a source code file, not a build artifact or temporary file, so no changes needed to .gitignore)
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+*.egg-info/
 
-(empty)
+# Dependencies
+.venv/
+venv/
+env/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.whl
+```
