@@ -1,4 +1,1 @@
-```
-# SQL query files - no build artifacts or dependencies detected
-# Current changes are only source/config files: query_users_over_18.sql
-```
+Nothing should be ignored based on the provided file changes, as they are only Julia source files (.jl) without any build artifacts, dependencies, or temporary files.
