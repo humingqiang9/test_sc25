@@ -1,4 +1,8 @@
 ```
-# Compiled files
-*.class
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
+.Renviron
 ```
