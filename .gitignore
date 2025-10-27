@@ -1,5 +1,29 @@
 ```
-# VBA files are source code - don't ignore them
-# The added VBA files (.vba) are source code and should be tracked
-# No build artifacts, dependencies, or temp files detected in changes
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
