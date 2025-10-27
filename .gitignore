@@ -1,4 +1,22 @@
 ```
-# Compiled files
-*.class
+# Configuration files
+*.json
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
