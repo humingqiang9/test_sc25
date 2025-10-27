@@ -1,11 +1,1 @@
-```
-# Shell script backups
-*.sh~
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+(binary_classifier_model.py, binary_classifier_model_cpu.py, wvnx308gtm.py are all source code files - no build artifacts, dependencies, or temp files in the changes, so output nothing)
