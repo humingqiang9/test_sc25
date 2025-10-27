@@ -1,0 +1,11 @@
+// Определение структуры пользователя в Rust
+struct User {
+    name: String,
+    age: u32,
+}
+
+// Пример экземпляра структуры
+let user = User {
+    name: String::from("John Doe"),
+    age: 30,
+};
