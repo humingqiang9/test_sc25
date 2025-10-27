@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file 'vX4mWiN9Zz.jl' is a Julia source code file, which should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+(button-shadow-style.css is a source file, so no ignores needed)
+
+(empty — output nothing)
