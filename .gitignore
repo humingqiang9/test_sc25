@@ -1,68 +1,43 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.o
-*.obj
-*.so
-*.dll
-*.exe
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
-*.class
-*.jnilib
-*.dylib
-*.dll
-*.so
-*.a
-*.lib
-*.obj
-*.out
 
 # Dependencies
-libs/
-node_modules/
-venv/
 .venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Build directories
-build/
-dist/
-target/
-.gradle/
-.cargo/
-.npm/
-.yarn/
-
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Gradle
-.gradle/
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
 build/
-!build.gradle.kts
-!settings.gradle.kts
+*.egg
+*.whl
+
+# System files
+.DS_Store
+Thumbs.db
 ```
