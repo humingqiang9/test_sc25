@@ -1,6 +1,8 @@
 ```
-# Compiled files
-*.class
-# Temp files
+# Temporary files
 *.tmp
+*.temp
+
+# Random generated files
+random_*.hcl
 ```
