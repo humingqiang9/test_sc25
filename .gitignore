@@ -1,13 +1,24 @@
 ```
-# PHP related
-*.php~
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Temporary files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -18,27 +29,12 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-vendor/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Build artifacts
-dist/
-build/
-*.phar
-*.so
-*.dll
-*.exe
-*.out
-
-# Cache
-.cache/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
