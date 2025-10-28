@@ -1,3 +1,5 @@
-(network_puppet_class_e219b699b10b7d7c.pp is a source code file, not a build artifact or temporary file, so no changes needed to .gitignore)
-
-(empty)
+```
+# Configuration files
+*.yml
+*.yaml
+```
