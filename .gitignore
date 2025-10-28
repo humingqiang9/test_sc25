@@ -1,9 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-```
+Nothing needs to be added to .gitignore for this change list. The file 'sine_wave_plot_2025.m' is a source code file that should be tracked in version control.
