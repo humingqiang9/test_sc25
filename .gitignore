@@ -1,6 +1,15 @@
 ```
-# Swap files
-*.txt
-swap_output_*.txt
-swap_template
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
