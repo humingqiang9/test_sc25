@@ -1,28 +1,53 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
 
 # Dependencies
-.mpc/
-octave-workspace
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
