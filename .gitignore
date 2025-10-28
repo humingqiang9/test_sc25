@@ -1,22 +1,4 @@
-```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
-# Dependencies
-.dune/
-.opam/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# Dune build directory
-_build/
+```toml
+# Configuration
+app_config.toml
 ```
