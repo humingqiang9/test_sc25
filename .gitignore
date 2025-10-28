@@ -1,4 +1,4 @@
 ```
-# Swap data files
-swap_data_*.txt
+# GraphQL schema files are source code - don't ignore them
+# schema.graphql and 8laqz9se.graphql should be tracked
 ```
