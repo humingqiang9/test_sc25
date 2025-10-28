@@ -1,3 +1,25 @@
-(network_puppet_class_e219b699b10b7d7c.pp is a source code file, not a build artifact or temporary file, so no changes needed to .gitignore)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-(empty)
+# Dependencies
+ebin/
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
