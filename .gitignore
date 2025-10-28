@@ -1,12 +1,1 @@
-```
-# Compiled Elixir files
-*.beam
-
-# Elixir compilation info files
-compilation_info_*.ex
-
-# Elixir build artifacts
-_build/
-ebin/
-cover/
-```
+Nothing should be ignored based on the provided file changes. The added file `user_interface_4827.ts` is a TypeScript source file that should be tracked in version control.
