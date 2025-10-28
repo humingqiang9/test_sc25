@@ -1,49 +1,35 @@
 ```
-# GraphQL files
-*.graphql
-
-# Common build artifacts
-*.pyc
-*.class
+# Compiled and build artifacts
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
 *.out
+build/
+dist/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-dist/
-build/
-target/
-.gradle/
+*.egg-info/
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
