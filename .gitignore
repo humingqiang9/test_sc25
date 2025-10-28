@@ -1,12 +1,25 @@
 ```
-# Compiled and build artifacts
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Build artifacts
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
 node_modules/
@@ -15,20 +28,8 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-dist/
-build/
 target/
 .gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -43,7 +44,7 @@ coverage/
 htmlcov/
 .coverage
 
-# Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
