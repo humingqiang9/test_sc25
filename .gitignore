@@ -1,10 +1,3 @@
-```
-# CI/CD workflows
-.github/
-!.github/workflows/
-!.github/workflows/test-workflow.yml
+(restart_service_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# If test-workflow.yml is in a different location
-**/test-workflow.yml
-
-```
+(empty — output nothing)
