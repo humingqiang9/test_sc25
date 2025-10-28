@@ -1,18 +1,24 @@
 ```
-# Compiled files
-*.pyc
-*.pp
+# PHP compiled files
+*.php~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.swp
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
