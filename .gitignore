@@ -1,4 +1,49 @@
 ```
-# Compiled files
-*.cs
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.hcr
+*.dyn_o
+*.p_o
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+cabal-dist/
+dist/
+dist-newstyle/
+.stack-work/
+.nix-hs/
+.hie/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.hpc/
+.tix
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
