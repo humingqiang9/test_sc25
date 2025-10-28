@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added files ('6a3hpzbelj.py', 'api_script_template.py') are Python source files, which should not be ignored.
+```
+# Puppet related
+*.pp.bak
+*.pp~
+```
