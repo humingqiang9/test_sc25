@@ -1,25 +1,23 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
+*.mex*
+*.o
+*.obj
+*.a
 *.so
 *.dll
 *.exe
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+*.m
+*.mat
+*.fig
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -27,45 +25,8 @@ nimcache/
 *.swp
 *.swo
 
-# Build directories
-build/
-dist/
-target/
-
-# Python artifacts (if any)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node artifacts (if any)
-node_modules/
-
-# Virtual environments (if any)
-venv/
-.venv/
-env/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Gradle
-.gradle/
-
-# Maven
-target/
-
-# Temporary files
-*.tmp
-*~
-.DS_Store
-Thumbs.db
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
 ```
