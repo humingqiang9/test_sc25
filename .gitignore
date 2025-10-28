@@ -1,1 +1,30 @@
-(empty)
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.obj
+*.out
+# Dependencies
+*.opam
+.opam/
+_dune/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# OCaml-specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
+```
