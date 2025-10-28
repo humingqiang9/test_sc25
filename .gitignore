@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file 'wUSo84A9nr.kt' is a Kotlin source file which should not be ignored.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.o
+*.obj
+*.out
+
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
