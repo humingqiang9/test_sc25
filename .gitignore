@@ -1,11 +1,5 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
+(button-style-9472.css is a source file, so no ignores needed)
+
+```css
+
 ```
