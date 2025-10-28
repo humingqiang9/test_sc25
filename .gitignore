@@ -1,4 +1,1 @@
-```
-# Swap data files
-swap_data_*.txt
-```
+Nothing to output - the file changes contain only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
