@@ -1,3 +1,4 @@
-(point_struct_random.swift is a source code file, so no ignores are needed)
-
-(empty - output nothing)
+```
+# Compiled and build artifacts
+*.fs
+```
