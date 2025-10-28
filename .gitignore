@@ -1,49 +1,35 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
+# Compiled files
+*.class
 
-# Python artifacts
-*.pyc
+# Dependencies
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-*~
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
+*.swp
+*.swo
 
 # Build artifacts
 dist/
 build/
+target/
+*.o
+*.obj
 *.out
 *.exe
 *.dll
