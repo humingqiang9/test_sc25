@@ -1,0 +1,5 @@
+This is a sample text file.
+This file contains some sample words.
+The word 'sample' appears multiple times in this file.
+Words like 'this', 'is', 'a', 'text', 'file' appear several times.
+The script should count all these words and show their frequencies.
