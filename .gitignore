@@ -1,68 +1,52 @@
-```typescript
+```
 # Compiled and build artifacts
-*.js
-*.ts
-*.tsx
-*.jsx
-*.cjs
-*.mjs
-*.map
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
+.venv/
+venv/
 node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build outputs
-dist/
-build/
-out/
-coverage/
-htmlcov/
-target/
-
-# Python artifacts (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-
-# Testing
-*.coverage
-coverage.xml
-.nyc_output/
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-*.DS_Store
-.directory
 
-# Compression files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
