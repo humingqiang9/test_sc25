@@ -1,3 +1,1 @@
-(network_puppet_class_e219b699b10b7d7c.pp is a source code file, not a build artifact or temporary file, so no changes needed to .gitignore)
-
-(empty)
+(book_data_42f8a7.json is a data file, not a build artifact, dependency, or temp file - it appears to be intentional project data that should be tracked)
