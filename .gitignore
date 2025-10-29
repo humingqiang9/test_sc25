@@ -1,68 +1,52 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.pyc
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.a
+*.jl.lib
+
+# Julia build artifacts
+.julia/
 __pycache__/
-*.pyo
-*.pyd
-*.class
-*.jnilib
-*.dylib
-*.dll
-*.so
-*.a
-*.lib
-*.obj
-*.out
+*.snoop
+*.mem
 
 # Dependencies
-libs/
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+julia-*/
+.julia/
+.julia_scratch/
 
-# Build directories
-build/
-dist/
-target/
-.gradle/
-.cargo/
-.npm/
-.yarn/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.temp
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Gradle
-.gradle/
+# Build artifacts
 build/
-!build.gradle.kts
-!settings.gradle.kts
+dist/
+target/
 ```
