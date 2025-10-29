@@ -1,4 +1,4 @@
 ```
-# Environment and user data
-.user_data.txt
+# Generated from file changes
+*.thrift
 ```
