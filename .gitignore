@@ -1,17 +1,23 @@
 ```
+# Swap files
+*swap_output_*.txt
+swap_template
+
 # Compiled and build artifacts
-*.pl~
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
