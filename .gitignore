@@ -1,4 +1,1 @@
-```
-# Docker-related
-Dockerfile.go-app
-```
+Nothing to ignore - the added file RandomController.java is a source code file that should be tracked in version control.
