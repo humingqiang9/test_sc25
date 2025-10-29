@@ -1,4 +1,4 @@
 ```
-# SQL query files - no build artifacts or dependencies detected
-# Current changes are only source/config files: query_users_over_18.sql
+# Compiled and build artifacts
+*.ex
 ```
