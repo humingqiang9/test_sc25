@@ -1,40 +1,5 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdo
-*.o
-*.obj
+(button_style_7394.css is a source file, so no .gitignore content needed)
 
-# Dependencies
-Pods/
-Carthage/
-build/
-DerivedData/
+```css
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp files
-*.tmp
-*.temp
 ```
