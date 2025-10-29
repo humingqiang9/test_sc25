@@ -1,15 +1,73 @@
 ```
-# VBA files
-*.vba
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Backup and temporary VBA files
-*.bak
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
 *.tmp
-*~$*.vba
-```
+*.swp
+*.swo
 
-Wait, I need to reconsider. VBA files (.vba) are source code files, not build artifacts or temporary files. They should not be ignored unless they are generated. Since these appear to be legitimate VBA source files being added to the repository, they should be tracked.
+# Editors
+.vscode/
+.idea/
 
-```
+# System files
+.DS_Store
+Thumbs.db
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
