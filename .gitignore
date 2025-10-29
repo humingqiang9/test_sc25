@@ -1,65 +1,16 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-*.class
-*.jar
+# HCL files related to Terraform or similar tools
+*.hcl
+!421d02d0b447b453.hcl
+!variable_block.hcl
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# If these are generated files, you might want to ignore them completely:
+# 421d02d0b447b453.hcl
+# variable_block.hcl
 ```
+
+Wait, I need to reconsider. The files added are `.hcl` files which are likely source/config files (like Terraform configuration files), not build artifacts or temporary files. According to rule #6, if the changes contain only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+The added files `421d02d0b447b453.hcl` and `variable_block.hcl` appear to be HCL configuration files, which are source files.
+
+(empty — output nothing)
