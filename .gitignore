@@ -1,39 +1,36 @@
-```python
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.so
-*.egg-info/
+```
+# Docker compose files
+docker-compose-*.yml
 
-# Dependencies
-.venv/
-venv/
-env/
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# Distribution / packaging
+# Build artifacts
 dist/
 build/
-*.egg
-*.whl
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
 ```
