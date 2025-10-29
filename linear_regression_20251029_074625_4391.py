@@ -1,0 +1,45 @@
+import tensorflow as tf
+import numpy as np
+
+# Generate synthetic data for linear regression
+num_samples = 1000
+X = np.random.randn(num_samples, 1).astype(np.float32)
+true_weight = 2.5
+true_bias = 1.0
+y = true_weight * X + true_bias + 0.1 * np.random.randn(num_samples, 1).astype(np.float32)
+
+# Create a simple linear regression model with Input layer to fix the warning
+model = tf.keras.Sequential([
+    tf.keras.Input(shape=(1,)),
+    tf.keras.layers.Dense(units=1)
+])
+
+# Compile the model
+model.compile(
+    optimizer='sgd',
+    loss='mean_squared_error',
+    metrics=['mae']
+)
+
+# Print model summary
+print("Model Summary:")
+model.summary()
+
+# Train the model
+print("\nTraining the model...")
+history = model.fit(X, y, epochs=50, verbose=1)
+
+# Get the learned parameters
+learned_weight, learned_bias = model.layers[1].get_weights()  # Index 1 because Input is at index 0
+print(f"\nLearned weight: {learned_weight[0][0]:.3f} (true: {true_weight})")
+print(f"Learned bias: {learned_bias[0]:.3f} (true: {true_bias:.1f})")
+
+# Make predictions
+predictions = model.predict(X[:5])
+print(f"\nFirst 5 predictions: {predictions.flatten()}")
+print(f"First 5 actual values: {y[:5].flatten()}")
+
+# Evaluate the model
+loss, mae = model.evaluate(X, y, verbose=0)
+print(f"\nFinal loss (MSE): {loss:.4f}")
+print(f"Mean Absolute Error: {mae:.4f}")
