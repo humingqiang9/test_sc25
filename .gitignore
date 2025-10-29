@@ -1,25 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.py~
+(matrix_mult_script_12345.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
 
-# Dependencies
-.venv/
-venv/
-.env
-.env.local
-*.env.*
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Generated files
-filtered_data_*.py
 ```
