@@ -1,4 +1,3 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+(book_data_983k2j.json is a data file, not a build artifact, dependency, or temp file - it should not be added to .gitignore)
+
+(empty - output nothing)
