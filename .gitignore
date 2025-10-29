@@ -1,4 +1,5 @@
 ```
-*.tmp
-temp_*
+# SQL and query files
+*.sql
+"insert_users_query_*$(date*
 ```
