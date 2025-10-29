@@ -1,6 +1,1 @@
-```
-# Swap files
-*.txt
-swap_output_*.txt
-swap_template
-```
+Nothing needs to be added to .gitignore for this change list. The file 'ancestor_relations.pl' is a source code file (Prolog file) that should not be ignored, and there are no build artifacts, dependencies, or temporary files in the changes.
