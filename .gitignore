@@ -1,16 +1,6 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-Cargo.lock
+*.js
 
 # Logs and temp files
 *.log
@@ -25,18 +15,20 @@ Cargo.lock
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Rust-specific
-**/target/
-Cargo.lock
-*.rs.bk
-*.tmp
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
-# Temporary files
-*.tmp
-*~
+# System files
 .DS_Store
 Thumbs.db
 ```
