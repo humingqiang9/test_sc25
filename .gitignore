@@ -1,31 +1,18 @@
 ```
-# Executables
-max_finder
-
-# Temporary result files
-*.txt
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# PowerShell session files
+*.ps1
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
+# Environment
+.env
+.env.local
+.env.*
 ```
