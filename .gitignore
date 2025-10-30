@@ -1,29 +1,9 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-ebin/
-_build/
-*.o
-*.obj
-
-# Dependencies
-deps/
-_rebar/
-_rebuild/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+temp_*.txt
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# PHP specific
+*.php~
+*.php.bak
 ```
