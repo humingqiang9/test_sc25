@@ -1,3 +1,16 @@
-The added files `"$(openssl` and `ebb76278715a1ef6.tex` don't match common ignore patterns - the first appears to be a malformed filename and the second is a TeX file which is typically source content. Since these don't fall into the categories of compiled files, dependencies, editor files, system files, or compressed files, and the change list doesn't contain typical build artifacts or dependency directories, no additional ignores are needed.
-
-(empty - output nothing)
+```
+# Jenkins artifacts
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
+```
