@@ -1,5 +1,22 @@
 ```
-# Puppet specific
-*.pp.bak
-*.pp~
+saida_j6mswgxg.txt
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 ```
