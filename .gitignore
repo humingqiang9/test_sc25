@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing to output - the change list contains only a source code file (.R file) and no build artifacts, dependencies, or temp files that need to be ignored.
