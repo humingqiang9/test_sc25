@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Swap files and results
-swap_result_*.txt
-```
+Nothing to output - the added file 'productos_12345.md' is a markdown source file and should not be ignored.
