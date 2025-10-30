@@ -1,1 +1,15 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is a Dart source file (`greeting_aynbuude.dart`), which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
