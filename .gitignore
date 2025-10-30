@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file 'vX4mWiN9Zz.jl' is a Julia source code file, which should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.pdf
+```
