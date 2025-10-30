@@ -1,4 +1,16 @@
 ```
-# Generated from file changes
-*.thrift
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.obj
+# Dependencies
+.Rproj.user/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.Rhistory
+.Rapp.history
 ```
