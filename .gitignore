@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_*.txt
-
-# GraphQL files that might be generated
-*.graphql
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file `focusDirective.vue` is a source code file that should be tracked in version control.
