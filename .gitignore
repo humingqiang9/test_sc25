@@ -1,38 +1,30 @@
 ```
-# Script files
-*.sh
+# Julia-specific ignores
+julia-*/
+*.ji
+*.cache
+appdata/
 
-# Environment
+# Data files
+*.dat
+
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
+# Dependencies and build artifacts
 node_modules/
-venv/
-.venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
 *.pyc
 *.class
 *.o
@@ -42,11 +34,19 @@ Thumbs.db
 *.a
 *.obj
 *.out
-
-# Coverage
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
