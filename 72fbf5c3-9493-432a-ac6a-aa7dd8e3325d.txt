@@ -1,0 +1,4 @@
+Exceção lançada e capturada:
+Tipo: java.lang.IllegalArgumentException
+Mensagem: Esta é uma exceção de exemplo
+Data e hora: Thu Oct 30 08:04:41 UTC 2025
