@@ -1,15 +1,18 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Compiled files
+*.cr
 
 # Dependencies
-vendor/
+lib/
+deps/
+*.so
+*.o
+*.obj
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -19,14 +22,11 @@ vendor/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
-cover.out
+# Build artifacts
+build/
+dist/
+target/
 ```
