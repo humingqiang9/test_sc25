@@ -1,20 +1,29 @@
-```bash
-# Temporary and build files
+```
+# SQL files that might be generated or temporary
+*.sql
+
+# If there are any build artifacts or temp files related to SQL processing
 *.tmp
+*.log
+
+# Environment files that might be created during database operations
+.env
+.env.local
+.env.*
+
+# Cache directories that might be created
+__pycache__/
+*.pyc
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors/IDE
-.vscode/
-.idea/
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
