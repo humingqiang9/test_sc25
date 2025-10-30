@@ -1,0 +1,5 @@
+DOM Manipulation Result:
+Element ID: target-text
+Original Text: Original Text
+New Text: This text has been changed by the DOM manipulation script!
+Timestamp: 2025-10-30T07:29:43.139Z
