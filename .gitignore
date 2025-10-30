@@ -1,1 +1,4 @@
-Nothing should be ignored since only a source code file (.cs) was added without any build artifacts, dependencies, or temporary files.
+```
+# Zig build artifacts and dependencies
+zig-linux-x86_64-0.13.0/
+```
