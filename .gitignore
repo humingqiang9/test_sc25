@@ -1,20 +1,91 @@
 ```
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Perl specific
-*.pl.bak
-*.plx.bak
-perl/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Perl
+*.pl~
+*.pm~
+*.t~
+blib/
+Makefile.old
+*.un~
+pm_to_blib/
+*.bs
+*.o
+*.x
+*.x~
+core
+core.*
+perl.*
+*.stackdump
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Build artifacts
+build/
+dist/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# System files
+.DS_Store
+Thumbs.db
 ```
