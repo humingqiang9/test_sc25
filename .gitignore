@@ -1,1 +1,17 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Swift source file.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+# Dependencies
+deps/
+_build/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
