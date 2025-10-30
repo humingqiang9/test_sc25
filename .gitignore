@@ -1,32 +1,10 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.log
-*.tmp
-*.out
-*.o
-*.obj
+# Backup files
+backup_*
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-*.exe
+# Script files (if they are temporary)
+*.sh
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build directories
-build/
-dist/
-target/
+# Test files
+test_file.txt
 ```
