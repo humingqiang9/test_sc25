@@ -1,9 +1,6 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tf.json
-.terraform/
-.terraform.lock.hcl
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.pp
 ```
