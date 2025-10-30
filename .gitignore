@@ -1,1 +1,11 @@
-Nothing should be ignored since only a Java source file was added.
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
+```
