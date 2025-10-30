@@ -1,1 +1,12 @@
-Nothing should be ignored since only a Rust source file (.rs) was added, which is a source code file and not a build artifact, dependency, or temporary file.
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+
+# Variables file (if it contains sensitive data)
+variable.tf
+```
