@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing should be ignored based on the provided file changes. The added file `random_file_writer.hs` is a Haskell source file and the modified file `README.md` is a markdown documentation file - both are source/config files that should not be ignored.
