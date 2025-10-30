@@ -1,8 +1,3 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Renviron
-```
+Nothing should be ignored based on the provided file changes. The added file 'mazFqcgLoI.f90' is a source code file (.f90 extension indicates Fortran 90 source code), which should not be ignored according to rule #7.
+
+(empty output)
