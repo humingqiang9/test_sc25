@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_4827.ts` is a TypeScript source file that should be tracked in version control.
+```
+# Dependencies and packages
+*.deb
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
