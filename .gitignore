@@ -1,36 +1,33 @@
-```
-# Compiled Python files
+```python
+# Compiled and build artifacts
 *.pyc
 __pycache__/
 
-# Virtual environments
-venv/
+# Dependencies
 .venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+*~
 ```
+
+Wait, let me reconsider this. The added files are just Python source files (.py), which are source code and should not be ignored. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list.
+
+(empty)
