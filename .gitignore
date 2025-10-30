@@ -1,1 +1,6 @@
-(empty)
+```
+# Generated from file changes
+# Thrift files - ignore compiled outputs
+*.thrift.gen
+gen-*/
+```
