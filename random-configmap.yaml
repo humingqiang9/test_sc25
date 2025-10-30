@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: default
+data:
+  # Variables de entorno
+  DATABASE_HOST: "localhost"
+  DATABASE_PORT: "5432"
+  API_URL: "https://api.example.com"
+  LOG_LEVEL: "info"
+  ENVIRONMENT: "production"
