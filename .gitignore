@@ -1,1 +1,31 @@
-Nothing should be ignored - all added files are source code (.py, .lua) which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.zig.cache/
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.zig/
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
