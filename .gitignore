@@ -1,15 +1,4 @@
 ```
-# Zig build artifacts
-zig-cache/
-*.zig-cache
-*.o
-*.obj
-*.out
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.cr
 ```
