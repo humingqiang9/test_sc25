@@ -1,0 +1,63 @@
+# Makefile for C++ project
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17
+LDFLAGS = 
+
+# Directories
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+TESTDIR = test
+
+# Source files and object files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/main
+TEST_TARGET = $(BINDIR)/test
+
+.PHONY: all build test clean run
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Link object files to create executable
+$(TARGET): $(OBJECTS) | $(BINDIR)
+	$(CXX) $(OBJECTS) -o $@ $(LDFLAGS)
+	@echo "Linking complete!"
+
+# Compile source files to object files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+	@echo "Compiled "$<" successfully!"
+
+# Create necessary directories
+$(OBJDIR):
+	@mkdir -p $(OBJDIR)
+
+$(BINDIR):
+	@mkdir -p $(BINDIR)
+
+# Test target
+test: $(TEST_TARGET)
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Create test executable (example - assumes test files exist)
+$(TEST_TARGET): $(OBJECTS) $(TESTDIR)/* | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(TESTDIR)/*.cpp -o $@ $(LDFLAGS)
+	@echo "Test executable created!"
+
+# Clean target
+clean:
+	@echo "Cleaning build files..."
+	@rm -rf $(OBJDIR)/*
+	@rm -rf $(BINDIR)/*
+	@echo "Clean complete!"
+
+# Run the executable
+run: build
+	@echo "Running $(TARGET)..."
+	./$(TARGET)
