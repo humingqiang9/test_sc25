@@ -1,0 +1,11 @@
+namespace py message_types
+namespace java com.example.message
+
+enum MessageType {
+  TEXT = 1,
+  IMAGE = 2,
+  VIDEO = 3,
+  AUDIO = 4,
+  FILE = 5,
+  SYSTEM = 6
+}
