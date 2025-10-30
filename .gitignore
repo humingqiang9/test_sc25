@@ -1,5 +1,10 @@
 ```
-# Temporary files
+# Kubernetes/YAML specific ignores (if needed)
+*.kubeconfig
+.kube/
+
+# Logs and temp files
+*.log
 *.tmp
 
 # Environment files
@@ -7,67 +12,30 @@
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
+# Dependencies and build artifacts (if any Python/Node present)
+node_modules/
+venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Node.js
-node_modules/
-
-# Build directories
 dist/
 build/
 target/
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage
+.mypy_cache/
+.pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Temporary generated files
-*.tmp
-*.swp
-*.swo
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System files
+.DS_Store
+Thumbs.db
 ```
