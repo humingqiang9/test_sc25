@@ -1,20 +1,26 @@
 ```
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.tar.gz
+*.tar
+*.gz
+*.zip
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Perl specific
-*.pl.bak
-*.plx.bak
-perl/
+# System files
+.DS_Store
+Thumbs.db
 ```
