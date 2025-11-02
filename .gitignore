@@ -1,1 +1,24 @@
-Nothing should be ignored since only a Java source file was added.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+# Dependencies
+target/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# MyPy
+.mypy_cache/
+# Pytest
+.pytest_cache/
+```
