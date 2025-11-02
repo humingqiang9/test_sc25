@@ -1,5 +1,5 @@
 ```
-# VBA files are source code - don't ignore them
-# The added VBA files (.vba) are source code and should be tracked
-# No build artifacts, dependencies, or temp files detected in changes
+# Logs and temp files
+*.log
+hs_err_pid*.log
 ```
