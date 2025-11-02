@@ -1,40 +1,34 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdo
 *.o
 *.obj
+*.mod
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-Pods/
-Carthage/
 build/
-DerivedData/
+dist/
+*.egg-info/
 
-# Environment
-.env
-.env.local
-.env.*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp files
-*.tmp
-*.temp
+# Environment
+.env
+.env.local
+*.env.*
 ```
