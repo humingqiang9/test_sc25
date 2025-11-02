@@ -1,15 +1,20 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.py~
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
+.paket/
+packages/
+node_modules/
 venv/
-.env
-.env.local
-*.env.*
+.venv/
 
 # Logs and temp files
 *.log
@@ -19,7 +24,9 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swo
 
-# Generated files
-filtered_data_*.py
+# System files
+.DS_Store
+Thumbs.db
 ```
