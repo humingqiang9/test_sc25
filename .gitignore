@@ -1,1 +1,24 @@
-Nothing to output - the added files are both Python source files (.py) which should not be ignored.
+```
+# Compiled and build artifacts
+*.cr~
+*.o
+*.obj
+*.out
+
+# Dependencies
+.libs/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
