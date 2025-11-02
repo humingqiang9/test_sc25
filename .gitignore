@@ -1,59 +1,38 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Dependencies
+node_modules/
 
-# GitLab CI
-.gitlab-ci.yml
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+# Build artifacts
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
+# Python
+__pycache__/
 *.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+*.pyo
+*.pyd
+*.py~
+.Python
+venv/
+.venv/
+.env
+.env.*
 
 # Compressed files
 *.zip
