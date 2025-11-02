@@ -1,15 +1,8 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-*.so
-*.a
-*.dll
+# Environment and config files
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -20,8 +13,31 @@ lib/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
