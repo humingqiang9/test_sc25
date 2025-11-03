@@ -2,17 +2,10 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-build/
-dist/
-*.egg-info/
+vendor/
 
 # Logs and temp files
 *.log
@@ -23,12 +16,8 @@ dist/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
