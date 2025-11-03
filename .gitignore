@@ -1,1 +1,4 @@
-Nothing to output - the added file 'find_emails.pl' is a source code file (Perl script) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Build artifacts
+makefile_TWBxIdFiGx
+```
