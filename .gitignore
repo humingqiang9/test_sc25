@@ -1,4 +1,11 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Output files
+*.txt
+*.out
+
+# Debian packages
+*.deb
+
+# Dependencies
+packages-microsoft-prod.deb
 ```
