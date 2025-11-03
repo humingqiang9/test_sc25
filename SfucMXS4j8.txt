@@ -1,0 +1,4 @@
+Exceção capturada: Esta é uma exceção lançada propositalmente!
+Data e hora: 2025-11-03T16:30:07.040755107
+StackTrace:
+ExceptionExample.main(ExceptionExample.java:9)
