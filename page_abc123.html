@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML5 Semântica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #444;
+            padding: 0.5rem;
+        }
+        
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 1rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        main {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        section {
+            margin-bottom: 2rem;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cabeçalho (Header)</h1>
+        <p>Este é o cabeçalho da página com elementos semânticos HTML5</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section>
+            <h2>Seção Principal</h2>
+            <p>Este é o conteúdo principal da página, dentro do elemento &lt;main&gt;.</p>
+        </section>
+        
+        <section>
+            <h2>Sobre Nós</h2>
+            <p>Esta seção contém informações sobre a empresa ou o site.</p>
+        </section>
+        
+        <article>
+            <h2>Artigo Exemplo</h2>
+            <p>Este é um artigo independente que poderia ser redistribuído ou lido separadamente.</p>
+        </article>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 - Todos os direitos reservados</p>
+        <p>Rodapé (Footer) da página</p>
+    </footer>
+</body>
+</html>
