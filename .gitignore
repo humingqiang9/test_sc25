@@ -1,41 +1,25 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-build/
-dist/
-target/
+*.o
+*.obj
+
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+venv/
+
 # Logs and temp files
 *.log
 *.tmp
-# System files
-.DS_Store
-Thumbs.db
-# Coverage
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
-.gradle/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
