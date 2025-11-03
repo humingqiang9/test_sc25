@@ -1,0 +1,26 @@
+# Makefile de exemplo com dependências entre alvos
+
+# Alvo principal
+all: programa
+
+# O executável depende do arquivo objeto
+programa: main.o funcoes.o
+	gcc -o programa main.o funcoes.o
+
+# Os arquivos objeto dependem dos arquivos-fonte
+main.o: main.c
+	gcc -c main.c
+
+funcoes.o: funcoes.c
+	gcc -c funcoes.c
+
+# Alvo para limpar arquivos temporários
+clean:
+	rm -f *.o programa
+
+# Alvo para compilar tudo
+build: clean all
+
+# Alvo de teste
+test: all
+	./programa
