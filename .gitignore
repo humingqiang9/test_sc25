@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file `focusDirective.vue` is a source code file that should be tracked in version control.
+```
+# Kubernetes deployment files
+*.yaml
+*.yml
+
+# Keep the specific deployment file that was added
+!nginx-deployment-1762180183.yaml
+```
