@@ -1,1 +1,25 @@
-Nothing needs to be added to .gitignore for this change list. The added file '9hno2o93f0.py' is a Python source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.swo
+
+# Dependencies
+.swift/
+.Packages/
+.build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
