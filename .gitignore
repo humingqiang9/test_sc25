@@ -1,5 +1,41 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
+build/
+dist/
+target/
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 # Logs and temp files
 *.log
-hs_err_pid*.log
+*.tmp
+# System files
+.DS_Store
+Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
