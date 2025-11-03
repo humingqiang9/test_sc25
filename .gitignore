@@ -1,44 +1,28 @@
 ```
-# PHP related
-*.php~
+# Temporary swap files
+*swap_result_*.txt
+swap_template
 
-# Temporary files
+# Compiled files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-vendor/
-
-# Build artifacts
-dist/
-build/
-*.phar
-*.so
-*.dll
-*.exe
-*.out
-
-# Cache
-.cache/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
