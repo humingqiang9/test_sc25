@@ -1,3 +1,24 @@
 ```
-*.pp
+# Database files
+*.db
+example.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
 ```
