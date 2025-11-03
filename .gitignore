@@ -1,4 +1,24 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Shell script backups and temporary files
+*.sh~
+*.tmp
+backup_*
+test_file.txt*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
