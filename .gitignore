@@ -1,2 +1,7 @@
+```
+# GraphQL schema files are source code - don't ignore them
+# product_schema.graphql should be tracked
+
 # No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present, so no additional ignores needed
+# Only source/config files present
+```
