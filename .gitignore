@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes, as they only contain source code files (.py files) without any build artifacts, dependencies, or temporary files.
+```fsharp
+# Build artifacts
+*.fsproj.user
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.out
+
+# Dependencies
+packages/
+.nuget/
+bin/
+obj/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
