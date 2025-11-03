@@ -1,16 +1,5 @@
 ```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.synctex(busy)
-*.pdf
+# JSON files that appear to be API responses or data files
+api_response.json
+mGoFmBOXO2hQ.json
 ```
