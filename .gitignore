@@ -1,16 +1,29 @@
 ```
 # Compiled and build artifacts
-*.html
+*.o
+*.obj
+*.hi
+*.dyn_o
+*.dyn_hi
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
