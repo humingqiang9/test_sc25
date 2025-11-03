@@ -1,0 +1,51 @@
+# Makefile for C++ project
+# Randomly named Makefile
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17
+LDFLAGS = 
+
+# Define source files and executable name
+SOURCES = $(wildcard *.cpp)
+EXECUTABLE = myapp
+
+# Test executable
+TEST_EXECUTABLE = test_runner
+
+# Build target - compiles the main executable
+build: $(EXECUTABLE)
+
+$(EXECUTABLE): $(SOURCES)
+	$(CXX) $(CXXFLAGS) $^ -o $@ $(LDFLAGS)
+
+# Test target - builds and runs tests
+test: $(TEST_EXECUTABLE)
+	./$(TEST_EXECUTABLE)
+
+$(TEST_EXECUTABLE): $(SOURCES)
+	# Compile with test flags or separate test files if needed
+	$(CXX) $(CXXFLAGS) -DTESTING $^ -o $@ $(LDFLAGS)
+	@echo "Running tests..."
+
+# Clean target - removes generated files
+clean:
+	rm -f $(EXECUTABLE) $(TEST_EXECUTABLE) *.o *.obj *.exe
+
+# Additional helpful targets
+.PHONY: build test clean all
+
+all: build
+
+# Install target (if needed)
+install: build
+	@echo "Installing $(EXECUTABLE)..."
+	# Add installation commands as needed
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  build  - Compile the project"
+	@echo "  test   - Build and run tests"
+	@echo "  clean  - Remove generated files"
+	@echo "  all    - Build the project (default)"
+	@echo "  help   - Show this help message"
