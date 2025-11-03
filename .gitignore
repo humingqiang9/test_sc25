@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes. The added file 'UKX8eccZgthsLBFu.hs' appears to be a Haskell source file, which should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Output files
+vector_output_*.txt
+```
