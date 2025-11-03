@@ -1,44 +1,18 @@
 ```
-# Compiled files
 *.o
 *.obj
-*.m
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
+*.mod
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.pyc
+*.class
 *.swp
 *.swo
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs
 *.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -61,4 +35,26 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+dist/
+build/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+.gradle/
+julia-*/
+zig*/
 ```
