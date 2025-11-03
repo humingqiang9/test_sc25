@@ -1,19 +1,42 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
+# Terraform files
+*.tf
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tf.json
 
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
@@ -22,37 +45,18 @@ coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
+# Compiled files
 *.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Build artifacts
-dist/
-build/
-*.out
+*.class
+*.o
 *.exe
 *.dll
 *.so
 *.a
 *.obj
+*.out
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-.env/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
+# Archives
 *.zip
 *.gz
 *.tar
