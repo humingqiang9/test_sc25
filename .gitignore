@@ -1,6 +1,33 @@
 ```
-# JSON files that appear to be temporary or generated
-*.json
-# Specific generated JSON file
-9b409eb8-7b6c-4aff-b337-db144be80c75.json
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
