@@ -1,4 +1,22 @@
 ```
-# Zig build artifacts and dependencies
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
