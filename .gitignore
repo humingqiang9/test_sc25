@@ -1,1 +1,1 @@
-Nothing should be added to .gitignore since the only change is adding a Jenkinsfile, which is a source/config file.
+Nothing should be ignored since the changes only include Python source files (.py) which are source code files.
