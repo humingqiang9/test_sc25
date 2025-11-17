@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'wUSo84A9nr.kt' is a Kotlin source file which should not be ignored.
+```
+# Temp files
+*.txt
+!filter_even_numbers.js
+```
