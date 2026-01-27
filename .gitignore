@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'compute_mean.m' is a source code file (MATLAB/Octave) and does not fall into any of the categories that should be ignored.
+Nothing needs to be added to .gitignore since only a Perl source file (word_counter.pl) was added, which is a source code file that should be tracked in version control.
