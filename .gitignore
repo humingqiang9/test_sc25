@@ -1,32 +1,3 @@
-```
-# Compiled and build artifacts
-*.vcd
-*.log
-*.tmp
-*.out
-*.o
-*.obj
+(concurrency_example.exs is a source code file, so no ignores needed)
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-*.exe
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build directories
-build/
-dist/
-target/
-```
+(empty - output nothing)
