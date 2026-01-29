@@ -1,4 +1,1 @@
-```
-# Terraform files
-*.tf
-```
+Nothing needs to be added to .gitignore since only a Scala source file (.scala) was added, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files were detected in the changes.
