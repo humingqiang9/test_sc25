@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes. The added file '835k49k76o.py' is a source code file that should be tracked in version control.
+```
+# Puppet-related files
+*.pp
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
