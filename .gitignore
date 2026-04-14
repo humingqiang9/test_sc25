@@ -1,5 +1,24 @@
-(factorial.rb is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+dist/
+build/
 
-```ruby
+# Dependencies
+node_modules/
 
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
