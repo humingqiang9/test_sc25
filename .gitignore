@@ -1,24 +1,28 @@
-```
+```rust
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
+
 # Dependencies
 target/
+Cargo.lock
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
 .vscode/
 .idea/
-# Coverage
-coverage/
-htmlcov/
-.coverage
-# MyPy
-.mypy_cache/
-# Pytest
-.pytest_cache/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
