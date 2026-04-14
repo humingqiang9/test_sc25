@@ -1,17 +1,22 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Configuration files
+*.config
+*.properties
+*.settings
 
-# Logs and temp files
-*.tmp
+# Logs
 *.log
 
-# Editors
-.vscode/
-.idea/
+# Temporary files
+*.tmp
+*.temp
+*.backup
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nfs*
 ```
