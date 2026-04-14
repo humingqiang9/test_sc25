@@ -1,25 +1,54 @@
-```
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.out
-*.adb
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
-.julia/
-*.julia/
-julia-*/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build directories
+build/
+dist/
+target/
+.out/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
 
 # System files
 .DS_Store
 Thumbs.db
-```
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+zig-cache/
+julia-*/
