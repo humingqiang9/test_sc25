@@ -1,11 +1,43 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
+# Visual Basic/Office files
+*.bas
+*.vba
+*.frm
+*.cls
+*.vbp
+*.dsr
+*.ctl
+*.pag
+*.dob
+*.vbw
+*.cache
 
-# Dependencies
-node_modules/
+# Office/COM objects
+*.tlb
+*.olb
+*.dll
+*.exe
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+*.bak
+*.wbk
+
+# Logs
+*.log
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -13,63 +45,8 @@ node_modules/
 *.swp
 *.swo
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution and build
-dist/
-build/
-target/
-out/
-
-# Python artifacts (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
-# Temporary files
-*.tmp
-*~
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+desktop.ini
 ```
